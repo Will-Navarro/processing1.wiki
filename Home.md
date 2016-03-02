@@ -1,4 +1,4 @@
-###Diseño de Interfaces de usuario
+##Diseño de Interfaces de usuario
 ### Tarea 1 - Tangramas de animales en processing usando VisualStructlib.pde
 ####Estudiante: William Navarro
 ![](https://github.com/Will-Navarro/processing1/blob/master/Imagenes.png)
